@@ -2,7 +2,7 @@
 ## Data Mapping
 
 
-### Data flow
+**Data flow**
 
 When REST API is invoked, the data flows through a series of steps:
 
@@ -119,7 +119,7 @@ that request was processed at each service.
 
 
 
-# API Caching
+## API Caching
 
 
 ## CORS
