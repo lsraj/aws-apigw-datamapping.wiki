@@ -1,4 +1,4 @@
-# REST API in AWS API Gateway
+
 
 Any REST API definition has three components:
 1) URL
