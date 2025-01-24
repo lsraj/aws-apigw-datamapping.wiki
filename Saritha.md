@@ -46,6 +46,11 @@
 | 83292| Early Learning Scholarship | 01/15/2025 | 01/28/2025 |   | Hihly Potential|
 
 
+### Dept of Agriculture 
+
+| Job ID        | Title         | Job Posted   | Closing Date | Salary range | Comments|
+| ------------- | ------------- |--------------|--------------|--------------|----------|
+| 82997| Dairy Plant Revew Office  |  | 01/30/2025 |   | Hihly Potential|
 
 
 ### AWS/Python (Region)
