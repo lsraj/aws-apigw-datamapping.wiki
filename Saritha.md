@@ -33,39 +33,6 @@
 | 83181| Research Analysis Specialist Senior | 01/10/2025 | 01/30/2025 |  $31.92 - $47.05 / hourly; $66,648 - $98,240  | Highly Potential|
 
 
-### Golang Dev (TCS/Amex):
- * Position requires a Bachelors degree in Computer Science, Engineering, or a related field followed by 4+ years of experience in a modern development stack Golang, Kafka, REST API
- * Experience in application design, software development, and testing in an Agile environment.
- * Experience with relational and NoSQL databases, including PostgreSQL, Couchbase, or Cassandra.
- * Experience designing and developing REST APIs for high volume clients.
- * Experience with continuous integration tools (Jenkins, Gitlab CI).
- * Experience with automated build and test frameworks a plus.
- * A proven hunger to learn new technologies and translate them into working software.
- * Experience with container and container orchestration technologies, such as Docker and Kubernetes.
- * Experience with Atlassian software development and collaboration tools (JIRA, Confluence, etc.).
- * Strong ability to develop unique, outside the box ideas
- * Strong analytical, problem-solving/quantitative skills
- * Willing to take risks, experiment, and share fresh perspectives
- * Aptitude for learning and applying programming concepts.
- * Ability to effectively communicate with internal and external business partners. Preferred Additional: Knowledge of the payments industry
- * Experience with coding skills across a variety of distributed technologies
- * Experience with open-source frameworks is a plus especially maintaining or contributing to open source projects!
- * Experience with a broad range of software languages and payments technologies
-
-### Interview
-
-* What is your role? What is backend?
-* What is the difference between an array and a slice?
-* How do you connect to DB in Golang?
-* What is the difference between goroutines and channels?
-* What are interfaces?
-* What are the REST APIs?
-* How do you authenticate with REST APIs?
-* How do you generate JWT tokens?
-* Questions on Kafka that I did not understand the question asked.
-
-
-
 ### AWS/Python (Region)
 
  * AWS (2+ Yrs).
