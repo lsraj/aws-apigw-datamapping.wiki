@@ -52,6 +52,17 @@
  * Experience with open-source frameworks is a plus especially maintaining or contributing to open source projects!
  * Experience with a broad range of software languages and payments technologies
 
+What is your role? What is backend?
+What is the difference between an array and a slice?
+How do you connect to DB in Golang?
+What is the difference between goroutines and channels?
+What are interfaces?
+What are the REST APIs?
+How do you authenticate with REST APIs?
+How do you generate JWT tokens?
+Questions on Kafka that I did not understand the question asked.
+
+
 
 ### AWS/Python (Region)
 
