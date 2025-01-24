@@ -9,6 +9,12 @@
 | 82951|Air Emission Inventory Coordinator Environmental Specialist 3 | 01/06/2025 | 01/27/2025 | $30.80 - $45.47 / hourly; $64,310 - $94,941 | Highly Potential with Biology masters |
 |82953 | Air Data Analyst - Research Analysis Spec | 01/03/2025 | 01/23/2025 | $27.84 - $40.82 / hourly; $58,129 - $85,232 | Highly Potential with Biology |
 | 82949 | Water Monitoring Specialist - Environmental Specialist 3 | 01/03/2025 | 01/23/2025 | $30.80 - $45.47 / hourly; $64,310 - $94,941 | End Date: 06/30/2026 |
+| 83061| Air Lab Data Reviewer - Env Spl 3 | 01/13/2025 | 02/03/2025|  |  |
+| 82940| Env Spl 2 | 01/07/2025 | 01/27/2025|  |  |
+
+
+
+
 
 
 ### Administrator Dept
@@ -31,6 +37,15 @@
 | Job ID        | Title         | Job Posted   | Closing Date | Salary range | Comments|
 | ------------- | ------------- |--------------|--------------|--------------|----------|
 | 83181| Research Analysis Specialist Senior | 01/10/2025 | 01/30/2025 |  $31.92 - $47.05 / hourly; $66,648 - $98,240  | Highly Potential|
+
+
+### Children Youth And Family
+
+| Job ID        | Title         | Job Posted   | Closing Date | Salary range | Comments|
+| ------------- | ------------- |--------------|--------------|--------------|----------|
+| 83292| Early Learning Scholarship | 01/15/2025 | 01/28/2025 |   | Hihly Potential|
+
+
 
 
 ### AWS/Python (Region)
