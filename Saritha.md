@@ -16,8 +16,8 @@
 | 83181 | Natural Resource Dept     | Research Analysis Specialist Senior | 01/30/2025 | Highly Potential|
 | 83292 | Children Youth and Family | Early Learning Scholarship          | 01/28/2025 |   | Hihly Potential|
 | 82997 | Dept of Agriculture       | Dairy Plant Revew Office            | 01/30/2025 | Hihly Potential|
-| 83407 | MN st Coll & U       | College Laboratory Asst 2_Biology            | 01/28/2025 | Hihly Potential|
-
+| 83407 | MN st Coll & U            | College Laboratory Asst 2_Biology   | 01/28/2025 | Hihly Potential|
+| 83412 | MN Dept of Agri.          |  Laboratory Scientist 1             | 02/04/2025 | Chemistry|                                      
 
 
 ### AWS/Python (Region)
