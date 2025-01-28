@@ -19,7 +19,7 @@
 | 83407 | MN st Coll & U            | College Laboratory Asst 2_Biology   | 01/28/2025 | Hihly Potential|
 | 83412 | MN Dept of Agri.          |  Laboratory Scientist 1             | 02/04/2025 | Chemistry|                                      
 | 81499 | Teachers Ret Asso         |            | 01/28/2025  | |  
-| 83470 | Veteran affairs           | 1/28/2025 | | |
+| 83470 | Veteran affairs           |  | 1/28/2025 | |
 
 
 81499
